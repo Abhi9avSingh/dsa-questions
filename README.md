@@ -10,4 +10,12 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
 <!---LeetCode Topics End-->
