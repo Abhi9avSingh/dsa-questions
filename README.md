@@ -16,8 +16,10 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abhi9avSingh/dsa-questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abhi9avSingh/dsa-questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
