@@ -22,6 +22,7 @@ readme!!
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhi9avSingh/dsa-questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -40,5 +41,10 @@ readme!!
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+## Bracket Sequences
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
 <!---LeetCode Topics End-->
