@@ -23,6 +23,7 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0443-string-compression](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0443-string-compression/) | Medium |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhi9avSingh/dsa-questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -36,4 +37,8 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+## Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 <!---LeetCode Topics End-->
