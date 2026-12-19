@@ -45,6 +45,7 @@ readme!!
 | [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
 | [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [2487-remove-nodes-from-linked-list](https://github.com/Abhi9avSingh/dsa-questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -53,4 +54,13 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
+| [2487-remove-nodes-from-linked-list](https://github.com/Abhi9avSingh/dsa-questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/Abhi9avSingh/dsa-questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2487-remove-nodes-from-linked-list](https://github.com/Abhi9avSingh/dsa-questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
 <!---LeetCode Topics End-->
