@@ -6,6 +6,7 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0152-maximum-product-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 ## Dynamic Programming
@@ -42,9 +43,14 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
+| [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0020-valid-parentheses/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 <!---LeetCode Topics End-->
