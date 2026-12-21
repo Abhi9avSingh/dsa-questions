@@ -8,6 +8,7 @@ readme!!
 | [0152-maximum-product-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -63,4 +64,12 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2487-remove-nodes-from-linked-list](https://github.com/Abhi9avSingh/dsa-questions/tree/main/2487-remove-nodes-from-linked-list/) | Medium |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 <!---LeetCode Topics End-->
