@@ -6,6 +6,7 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0152-maximum-product-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0152-maximum-product-subarray/) | Medium |
+| [0560-subarray-sum-equals-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0739-daily-temperatures](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0739-daily-temperatures/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
@@ -67,9 +68,11 @@ readme!!
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 <!---LeetCode Topics End-->
