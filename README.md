@@ -81,4 +81,8 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0197-rising-temperature](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0197-rising-temperature/) | Easy |
 <!---LeetCode Topics End-->
