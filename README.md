@@ -85,4 +85,5 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0197-rising-temperature](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0197-rising-temperature/) | Easy |
+| [1280-students-and-examinations](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1280-students-and-examinations/) | Easy |
 <!---LeetCode Topics End-->
