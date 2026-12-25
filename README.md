@@ -85,6 +85,7 @@ readme!!
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0176-second-highest-salary](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0176-second-highest-salary/) | Medium |
+| [0184-department-highest-salary](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0184-department-highest-salary/) | Medium |
 | [0197-rising-temperature](https://github.com/Abhi9avSingh/dsa-questions/tree/main/0197-rising-temperature/) | Easy |
 | [1280-students-and-examinations](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1280-students-and-examinations/) | Easy |
 | [1484-group-sold-products-by-the-date](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
