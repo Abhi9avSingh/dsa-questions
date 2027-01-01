@@ -91,4 +91,5 @@ readme!!
 | [1045-customers-who-bought-all-products](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1045-customers-who-bought-all-products/) | Medium |
 | [1280-students-and-examinations](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1280-students-and-examinations/) | Easy |
 | [1484-group-sold-products-by-the-date](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1484-group-sold-products-by-the-date/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/Abhi9avSingh/dsa-questions/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
